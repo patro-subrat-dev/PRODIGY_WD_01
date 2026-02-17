@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Infotech | Task-01 Responsive Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">PRODIGY</a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-extras">
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox" />
+                        <div class="slider"></div>
+                    </label>
+                </div>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content reveal">
+            <h1>Innovative Solutions</h1>
+            <p>Building the future of the web, one pixel at a time.</p>
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="reveal">About Our Vision</h2>
+            <div class="content-wrapper">
+                <p class="reveal">At <strong>PRODIGY</strong>, we believe every digital interaction is an opportunity. Founded in 2024, our team has grown into a full-scale digital agency focused on clean code and user-centric design.</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-item reveal">
+                    <span>Frontend Development</span>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item reveal">
+                    <span>UI/UX Design</span>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-item reveal">
+                    <span>SEO & Marketing</span>
+                    <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section alt-bg">
+        <div class="container">
+            <h2 class="reveal">Our Specialized Services</h2>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Building scalable, lightning-fast web applications using modern frameworks.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-paint-brush service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centric design that prioritizes accessibility and intuitive navigation.</p>
+                </div>
+                <div class="service-card reveal">
+                    <i class="fas fa-chart-line service-icon"></i>
+                    <h3>SEO Optimization</h3>
+                    <p>Optimizing your digital footprint to ensure you rank higher and drive traffic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="reveal">Featured Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item reveal">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=600" alt="Project 1">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-text">
+                            <h3>E-Commerce Platform</h3>
+                            <a href="#" class="btn-small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=600" alt="Project 2">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-text">
+                            <h3>Fitness Tracker</h3>
+                            <a href="#" class="btn-small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item reveal">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600" alt="Project 3">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-text">
+                            <h3>Data Analytics</h3>
+                            <a href="#" class="btn-small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section alt-bg">
+        <div class="container">
+            <h2 class="reveal">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <div class="info-item"><i class="fas fa-envelope"></i> hello@prodigy.com</div>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i> 123 Tech Ave, New Delhi</div>
+                    <div class="info-item"><i class="fas fa-phone"></i> +191 56741 08972</div>
+                </div>
+
+                <form action="https://formspree.io/f/your-id-here" method="POST" class="contact-form reveal">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="_replyto" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
